@@ -1,0 +1,29 @@
+[0m[[0m[0mdebug[0m] [0m[0mCreated transactional ClassFileManager with tempDir = C:\Users\nongc\OneDrive\เดสก์ท็อป\project\FPEtlPipeline\target\scala-2.13\classes.bak[0m
+[0m[[0m[0mdebug[0m] [0m[0mAbout to delete class files:[0m
+[0m[[0m[0mdebug[0m] [0m[0m	EnrichedDigitalHabit$.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	ETLPipeline$$anonfun$1.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	ETLPipeline$.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	DigitalHabit.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	DigitalHabit$.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	EnrichedDigitalHabit.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	ETLPipeline$$anonfun$2.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	ETLPipeline.class[0m
+[0m[[0m[0mdebug[0m] [0m[0mWe backup class files:[0m
+[0m[[0m[0mdebug[0m] [0m[0m	EnrichedDigitalHabit$.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	ETLPipeline$$anonfun$1.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	ETLPipeline$.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	DigitalHabit.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	DigitalHabit$.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	EnrichedDigitalHabit.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	ETLPipeline$$anonfun$2.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	ETLPipeline.class[0m
+[0m[[0m[0mdebug[0m] [0m[0mRegistering generated classes:[0m
+[0m[[0m[0mdebug[0m] [0m[0m	EnrichedDigitalHabit$.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	ETLPipeline$$anonfun$1.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	ETLPipeline$.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	DigitalHabit.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	DigitalHabit$.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	EnrichedDigitalHabit.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	ETLPipeline$$anonfun$2.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	ETLPipeline.class[0m
+[0m[[0m[0mdebug[0m] [0m[0mRemoving the temporary directory used for backing up class files: C:\Users\nongc\OneDrive\เดสก์ท็อป\project\FPEtlPipeline\target\scala-2.13\classes.bak[0m

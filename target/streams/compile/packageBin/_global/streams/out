@@ -1,0 +1,21 @@
+[0m[[0m[0mdebug[0m] [0m[0mPackaging C:\Users\nongc\OneDrive\เดสก์ท็อป\project\FPEtlPipeline\target\scala-2.13\fpetlpipeline_2.13-1.0.jar ...[0m
+[0m[[0m[0mdebug[0m] [0m[0mInput file mappings:[0m
+[0m[[0m[0mdebug[0m] [0m[0m	pipeline[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  C:\Users\nongc\OneDrive\เดสก์ท็อป\project\FPEtlPipeline\target\scala-2.13\classes\pipeline[0m
+[0m[[0m[0mdebug[0m] [0m[0m	pipeline\DigitalHabit$.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  C:\Users\nongc\OneDrive\เดสก์ท็อป\project\FPEtlPipeline\target\scala-2.13\classes\pipeline\DigitalHabit$.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	pipeline\DigitalHabit.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  C:\Users\nongc\OneDrive\เดสก์ท็อป\project\FPEtlPipeline\target\scala-2.13\classes\pipeline\DigitalHabit.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	pipeline\EnrichedDigitalHabit$.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  C:\Users\nongc\OneDrive\เดสก์ท็อป\project\FPEtlPipeline\target\scala-2.13\classes\pipeline\EnrichedDigitalHabit$.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	pipeline\EnrichedDigitalHabit.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  C:\Users\nongc\OneDrive\เดสก์ท็อป\project\FPEtlPipeline\target\scala-2.13\classes\pipeline\EnrichedDigitalHabit.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	pipeline\ETLPipeline$$anonfun$1.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  C:\Users\nongc\OneDrive\เดสก์ท็อป\project\FPEtlPipeline\target\scala-2.13\classes\pipeline\ETLPipeline$$anonfun$1.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	pipeline\ETLPipeline$$anonfun$2.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  C:\Users\nongc\OneDrive\เดสก์ท็อป\project\FPEtlPipeline\target\scala-2.13\classes\pipeline\ETLPipeline$$anonfun$2.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	pipeline\ETLPipeline$.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  C:\Users\nongc\OneDrive\เดสก์ท็อป\project\FPEtlPipeline\target\scala-2.13\classes\pipeline\ETLPipeline$.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	pipeline\ETLPipeline.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  C:\Users\nongc\OneDrive\เดสก์ท็อป\project\FPEtlPipeline\target\scala-2.13\classes\pipeline\ETLPipeline.class[0m
+[0m[[0m[0mdebug[0m] [0m[0mDone packaging.[0m
